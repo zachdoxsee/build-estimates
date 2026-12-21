@@ -1,0 +1,6 @@
+{
+  "name": "build-estimates",
+  "version": "0.3.1",
+  "description": "Realistic time estimates for build work, from your own Claude history on this machine.",
+  "author": { "name": "Zach Doxsee" }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "zach-tools",
+  "owner": { "name": "Zach Doxsee" },
+  "plugins": [
+    { "name": "build-estimates", "source": "./", "description": "Realistic time estimates for build work, from your own Claude history on this machine." }
+  ]
+}
